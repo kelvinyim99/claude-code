@@ -250,7 +250,7 @@ add('b-tee','白色T恤','top',half(d,'#f4f1ea')+mir(ln('M181 166Q186 185 202 18
 
 {const d='M202 176Q184 176 170 166L158 170Q134 177 117 196Q104 262 93 330L77 440L106 444L124 330Q136 286 148 244Q148 300 154 345Q150 400 136 446Q170 452 202 452Z';
 let s='';for(let y=202;y<452;y+=22)s+=`<rect x="60" y="${y}" width="280" height="8" fill="#1f2d4d"/>`;
-add('b-stripe','条纹长袖','top',mir(p(d,'#f7f5f0'))+`<g clip-path="url(#cl)">${s}</g>`+mir(sh(d)+ln('M170 166Q184 181 202 181','#1f2d4d',3)),{defs:`<clipPath id="cl">${mir(p(d,'#000'))}</clipPath>`,shape:mir(p(d,'#000'))});}
+add('b-stripe','条纹长袖','top',mir(p(d,'#f7f5f0'))+`<g clip-path="url(#cl)">${s}</g>`+mir(sh(d)+ln('M170 166Q184 181 202 181','#1f2d4d',3)),{defs:`<clipPath id="cl"><path d="${d}"/><path d="${d}" transform="matrix(-1 0 0 1 400 0)"/></clipPath>`,shape:mir(p(d,'#000'))});}
 
 {const d='M202 196L184 166L160 171Q134 177 117 196Q104 262 93 330L77 436L106 440L124 330Q136 286 148 244Q148 300 154 345Q150 410 138 462Q170 474 202 470Z',c='M202 200L184 162L175 167L171 184L190 212Z';
 add('b-shirt','浅蓝衬衫','top',half(d,'#c9dcef')+mir(p('M78 424L106 428L106 440L77 436Z','#b3c9e1')+fold('M150 300Q156 330 154 360')+ln('M160 238H184V258Q172 264 160 258Z','#8fa6c0',1.2)+p(c,'#dbe7f4')+sh(c))+ln('M200 206V470','#8fa6c0',1.2)+[228,266,304,342,380,418].map(y=>`<circle cx="200" cy="${y}" r="2.6" fill="#fff" stroke="#8fa6c0"/>`).join(''));}
